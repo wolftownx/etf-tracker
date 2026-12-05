@@ -9,3 +9,4 @@ date,compared_to,ticker,name,action,old_shares,new_shares,raw_change_pct,adjuste
 2026-11-24,2026-11-23,2696687D,Brookfield Infrastructure Partners Inc,SOLD OUT,324939,0,-100.0%,-100.0%,
 2026-11-24,2026-11-23,BIP,Brookfield Infrastructure Partners Inc,NEW POSITION,0,325689,,,
 2026-12-01,2026-11-30,VGSH,Vanguard Short-Term Treasury ETF,BUY,74405,84298,+13.3%,+9.1%,
+2026-12-07,2026-12-04,VGSH,Vanguard Short-Term Treasury ETF,BUY,85034,93393,+9.8%,+9.8%,
