@@ -11,3 +11,4 @@ date,compared_to,ticker,name,action,old_shares,new_shares,raw_change_pct,adjuste
 2026-12-01,2026-11-30,VGSH,Vanguard Short-Term Treasury ETF,BUY,74405,84298,+13.3%,+9.1%,
 2026-12-07,2026-12-04,VGSH,Vanguard Short-Term Treasury ETF,BUY,85034,93393,+9.8%,+9.8%,
 2026-12-08,2026-12-07,LINE,Lineage Inc,SELL,180063,90325,-49.8%,-50.0%,
+2026-12-14,2026-12-11,LINE,Lineage Inc,SOLD OUT,90521,0,-100.0%,-100.0%,
